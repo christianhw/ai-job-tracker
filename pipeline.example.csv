@@ -1,0 +1,12 @@
+Section,#,Company,Role,Location,Job link,Applied,Stage,Status,Milestone,LastContact,FollowUpDate,Notes
+a. In progress,1,Alpha Corp,Chief of Staff,Singapore,https://linkedin.com/jobs/1,2026-05-05,Application,Awaiting response,,,,Applied via LinkedIn
+a. In progress,2,Beta Ventures,Strategy Lead,Singapore,https://linkedin.com/jobs/2,2026-05-10,Application,CV viewed,2026-05-22,,,Recruiter confirmed CV viewed
+a. In progress,3,Gamma Tech,Chief of Staff,Singapore,https://linkedin.com/jobs/3,2026-05-15,Screening,Scheduled,2026-06-09,,,Interview confirmed for 9 Jun
+a. In progress,4,Delta Group,Strategy & Ops Lead,Singapore,https://linkedin.com/jobs/4,2026-04-20,Round 1,Awaiting response,2026-05-22,,,Interview done 22 May
+a. In progress,5,Epsilon AI,Founder's Associate,Singapore,https://linkedin.com/jobs/5,2026-04-01,Round 1,Warm exchange,2026-05-10,2026-04-18,,Good conversation with HM
+a. In progress,6,Zeta Partners,Chief of Staff,Singapore,https://linkedin.com/jobs/6,2026-02-15,Application,On hold,,2026-03-25,,Company said on hold due to headcount freeze
+a. In progress,7,Kappa Studio,Chief of Staff,Singapore,https://linkedin.com/jobs/7,2026-05-20,Round 1,Rejected,2026-06-06,,,Rejected after Round 1
+b. To apply first,8,Eta Scale,Chief of Staff,Singapore,https://linkedin.com/jobs/8,,,,,,,Strong JD - apply this week
+c. Backlog,9,Iota Fintech,Strategy & Ops Lead,Singapore,https://linkedin.com/jobs/9,,,,,,,Good role but lower priority
+d. Rejected/Closed,10,Theta Corp,Strategy Lead,Singapore,https://linkedin.com/jobs/10,2026-04-10,Application,Rejected,2026-05-01,,,Rejected at CV screen
+d. Rejected/Closed,11,Lambda Co,Founder's Associate,Singapore,https://linkedin.com/jobs/11,2026-03-01,Round 2,Withdrawn,2026-04-15,2026-04-15,,Withdrew - role scope changed
