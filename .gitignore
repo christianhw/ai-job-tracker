@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 pipeline.csv
 .claude/settings.local.json
+PRIVATE_CONTEXT.md

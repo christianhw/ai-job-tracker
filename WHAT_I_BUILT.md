@@ -5,22 +5,11 @@
 
 ---
 
-## How to Resume This Project (Fresh Session)
+## Project Status (as of July 2026)
 
-**In Cowork:** Start a new session and say:
-> "Read CAREER_CONTEXT.md in the 2210 3rd job hunting folder, and WHAT_I_BUILT.md in the ai-job-tracker folder. We're building an AI-powered job application tracker. Continue from where we left off."
-
-**In Claude Code:** Navigate to the project folder and run `claude`. The code files persist. Brief Claude Code with:
-> "We're building a job application tracker. The JD scorer (app.py) is complete. We're about to build Module 2 — the pipeline tracker. Read WHAT_I_BUILT.md for full context."
-
-**GitHub repo:** https://github.com/christianhw/ai-job-tracker — `main` branch is stable. Active development on `feature/module-2`.
-
-**Venv location:** `~/.venvs/ai-job-tracker` (moved out of Google Drive to avoid slow syncing). To activate: `source ~/.venvs/ai-job-tracker/bin/activate`. To run the app: `cd` to the project folder then `streamlit run app.py`.
-
-**Current status (as of July 2026):**
-- Module 1 (JD Scorer): Complete. Streamlit app with structured inputs, company research via web search, editable research box, and structured verdict output.
-- Module 2 (Pipeline Tracker & Follow-up Alerts): **Complete — shipped 6 Jul 2026 as v1.0 on n8n Cloud, running daily 8am Jakarta.** See the Module 2 section below and Iteration 5.
-- Module 3 (CV Tailoring): Planned. Requires CV_context.md first.
+- **Module 1 — JD Scorer:** Complete. Streamlit app with structured inputs, company research via web search, and structured Apply/Maybe/NGTA verdicts.
+- **Module 2 — Pipeline Tracker & Follow-up Alerts:** Complete — shipped 6 Jul 2026 as v1.0 on n8n Cloud, running daily 8am Jakarta. See the Module 2 section and Iteration 5.
+- **Module 3 — CV Tailoring:** Planned.
 
 ---
 
@@ -32,24 +21,6 @@ One company's public definition of what they wanted crystallised this:
 > *"We mean people who've built systems, automated end-to-end workflows, created internal tooling, integrated platforms, and engineered real operational leverage with modern AI tools — and who rebuild it all when the tools get better."*
 
 I decided to close that gap by building something I actually needed: an automated system to manage my own job search.
-
----
-
-## My Job Hunting Process (What This System Is Automating)
-
-The full workflow has 6 steps. This tool currently automates Step 3, with Step 5–6 planned for future modules.
-
-1. **LinkedIn shortlisting (manual, stays manual):** LinkedIn sends 300+ job notifications per week across saved criteria (Manager Strategy Operations, Growth Manager, Chief of Staff, etc.). Chris manually reviews and saves the ~20 roles worth evaluating. This step cannot be delegated to Claude — feeding 300 JDs would exhaust token limits every session.
-
-2. **Pre-screening (manual):** Before feeding to the scorer, Chris checks his NGTA log (currently an Excel file) to see if he's evaluated this company/role before. If yes, he skips it. This prevents re-evaluating the same postings that recur on LinkedIn.
-
-3. **JD evaluation (this tool — automated):** The 20 shortlisted JDs are fed into the scorer one by one. Each returns a structured Apply / Maybe / NGTA verdict with criterion-by-criterion reasoning. Chris reviews and approves or overrides each verdict.
-
-4. **Pipeline recording (semi-automated, planned):** Approved "Apply" and "Maybe" roles get added to the job tracker in `CAREER_CONTEXT.md`. Currently manual. NGTA verdicts are logged to an external file (currently Excel) for future reference.
-
-5. **Application execution (Cowork + Claude):** For Apply/Maybe roles, Chris uses Claude for CV tailoring (`CV_context.md`), cover letter creation (`COVER_LETTER_GUIDE.md`), and ad hoc application form advice (salary expectations, notice period, non-compete questions). These context files are planned — not yet built.
-
-6. **Interview prep (Cowork + Claude):** When called for interview, Claude generates a company/role cheatsheet using `INTERVIEW_PROTOCOL.md`. This file is planned — not yet built.
 
 ---
 
